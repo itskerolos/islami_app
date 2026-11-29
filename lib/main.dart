@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:islami_app/core/routes/app_routes.dart';
 import 'package:islami_app/ui/home/home_screen.dart';
+import 'package:islami_app/ui/on_boarding/on_boarding_screen.dart';
 import 'package:islami_app/ui/splash/splash_screen.dart';
 
 void main() {
@@ -18,6 +19,7 @@ class MyApp extends StatelessWidget {
       routes: {
         AppRoutes.splash : (_) => SplashScreen(),
         AppRoutes.home : (_) => HomeScreen(),
+        AppRoutes.onBoarding : (_) => OnBoardingScreen(),
       },
     );
   }
